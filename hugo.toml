@@ -1,0 +1,34 @@
+baseURL = 'https://liuboyu11.github.io/'
+locale = 'zh-Hans-CN'
+title = 'Yu BLog'
+theme = 'PaperMod'
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[[menus.main]]
+name = "Posts"
+pageRef = "/posts"
+weight = 10
+
+[[menus.main]]
+name = "Archives"
+pageRef = "/archives"
+weight = 20
+
+[[menus.main]]
+name = 'Categories'
+pageRef = '/categories'
+weight = 30
+
+[[menus.main]]
+name = "Tags"
+pageRef = "/tags"
+weight = 40
+
+[[menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 50
+
+
